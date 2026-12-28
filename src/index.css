@@ -1,0 +1,30 @@
+body { margin: 0; min-height: 100vh; background: #d3d3d3; font-family: Arial, sans-serif; }
+main { max-width: 1050px; margin: 0 auto; padding: 8px 20px 40px; }
+.login { width: 260px; margin: 80px auto; padding: 16px 20px; background: #fff;
+  border: 2px solid #000; border-radius: 4px; text-align: center; }
+.login input { width: 160px; }
+.login button { display: block; margin: 20px auto 0; padding: 8px 18px; font-size: 16px; }
+.top { display: flex; flex-wrap: wrap; gap: 60px; padding-left: 20px; }
+.hint { flex: 1; min-width: 220px; margin-top: 50px; }
+.board { display: grid; grid-template-columns: 130px minmax(0, 290px) auto;
+  gap: 10px 12px; align-items: center; justify-content: start; padding: 8px 12px; }
+.guess-row { display: contents; }
+.guess-row button { justify-self: start; }
+.letters { display: flex; flex-wrap: nowrap; gap: 8px; grid-column: 2 / 4; }
+.box, .char-input { width: 30px; height: 30px; box-sizing: content-box; padding: 0;
+  background: #fff; border: 2px solid #000; border-radius: 0; text-align: center; }
+.box { display: inline-flex; align-items: center; justify-content: center; }
+.word-input { height: 30px; padding: 0 6px; border: 2px solid #000; border-radius: 0; }
+.logout { text-align: right; }
+.actions { display: flex; gap: 10px; }
+.result { text-align: center; }
+.result h1 { margin: 8px 0 16px; }
+.win { color: #38761d; }
+.lose { color: #b00020; }
+.play-again { font-size: 20px; padding: 10px 14px; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+@media (max-width: 480px) {
+  .board { grid-template-columns: 80px minmax(0, 1fr) auto; padding: 8px 0; }
+  .letters { gap: 3px; }
+  .box { width: 22px; }
+}
